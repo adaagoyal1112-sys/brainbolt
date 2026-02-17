@@ -6,7 +6,7 @@ An adaptive quiz platform that serves one question at a time, intelligently adju
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/brainbolt.git
+git clone https://github.com/sassyredfox/brainbolt.git
 cd brainbolt
 
 # Run everything with a single command
